@@ -1,0 +1,3 @@
+Towards Position-Independent Sensing for Gesture Recognition with Wi-Fi
+ACM UbiComp / IMWUT · 2021
+2026-12-10
