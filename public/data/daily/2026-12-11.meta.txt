@@ -1,0 +1,3 @@
+Efficient sparse collective communication and its application to accelerate distributed deep learning
+ACM SIGCOMM · 2021
+2026-12-11
